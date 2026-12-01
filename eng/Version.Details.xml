@@ -11,25 +11,25 @@
     </Dependency>
   </ProductDependencies>
   <ToolsetDependencies>
-    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="9.0.0-beta.26431.8">
+    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="9.0.0-beta.26574.5">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>ee364d8268f86d6a2ab859f6cc82ca6f9d20b31c</Sha>
+      <Sha>6ec8059e3a226c36ed555c6e7df48b2f44669c58</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Build.Tasks.Templating" Version="9.0.0-beta.26431.8">
+    <Dependency Name="Microsoft.DotNet.Build.Tasks.Templating" Version="9.0.0-beta.26574.5">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>ee364d8268f86d6a2ab859f6cc82ca6f9d20b31c</Sha>
+      <Sha>6ec8059e3a226c36ed555c6e7df48b2f44669c58</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.XUnitExtensions" Version="9.0.0-beta.26431.8">
+    <Dependency Name="Microsoft.DotNet.XUnitExtensions" Version="9.0.0-beta.26574.5">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>ee364d8268f86d6a2ab859f6cc82ca6f9d20b31c</Sha>
+      <Sha>6ec8059e3a226c36ed555c6e7df48b2f44669c58</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.XUnitConsoleRunner" Version="2.9.0-beta.26431.8">
+    <Dependency Name="Microsoft.DotNet.XUnitConsoleRunner" Version="2.9.0-beta.26574.5">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>ee364d8268f86d6a2ab859f6cc82ca6f9d20b31c</Sha>
+      <Sha>6ec8059e3a226c36ed555c6e7df48b2f44669c58</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.RemoteExecutor" Version="9.0.0-beta.26431.8">
+    <Dependency Name="Microsoft.DotNet.RemoteExecutor" Version="9.0.0-beta.26574.5">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>ee364d8268f86d6a2ab859f6cc82ca6f9d20b31c</Sha>
+      <Sha>6ec8059e3a226c36ed555c6e7df48b2f44669c58</Sha>
     </Dependency>
   </ToolsetDependencies>
 </Dependencies>
